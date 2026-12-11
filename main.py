@@ -11,3 +11,5 @@ min=(hour-hour1)*60
 min1=int(min)
 sec=(min-min1)*60
 print(f"You live for {ur_age1} years, {day} days, {hour} hours, {min} minuets, and {sec} seconds ")
+print(" ")
+print("so hey I officially start codding in github and vscode")
