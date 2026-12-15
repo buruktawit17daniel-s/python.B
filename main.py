@@ -13,3 +13,8 @@ sec=(min-min1)*60
 print(f"You live for {ur_age1} years, {day} days, {hour} hours, {min} minuets, and {sec} seconds ")
 print(" ")
 print("so hey I officially start codding in github and vscode")
+name = input("what is ur name:")
+age = int(input('how old were you:'))
+age = age + 1 
+print("Happy Birthday")
+print("you are", age, "years old")
